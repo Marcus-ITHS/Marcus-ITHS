@@ -1,41 +1,47 @@
 # Marcus Österlind
-**IT Security Specialist Student | Gothenburg**
 
-Currently studying IT Security Specialist (IT-Säkerhetsspecialist) at the IT-College (IT-Högskolan), in Gothenburg (graduating in 2027). Translating 10 years of experience in high-stress crisis management (Prison & Probation Service) & structured support work in autism care (LSS) into a methodical & reliable approach to cybersecurity operations through my curiosity.
+**IT Security Specialist Student | DevSecOps, Infrastructure & Incident Response | Gothenburg, Sweden**
 
-Available for internships (Lärande i Arbete / LIA):
-* **LIA 1:** Autumn 2026 (v.38 – v.45)
-* **LIA 2 (including Degree Project):** Spring 2027 (v.7 – v.23)
+Final-year **IT Security Specialist** student at IT-Högskolan in Gothenburg (400 YH credits, **SeQF Level 6**, graduating June 2027). I have been tinkering with computers, networks, and how systems work under the hood for over 25 years, and I learn best by building, hardening, and breaking lab environments myself.
 
----
+Before switching careers into cybersecurity, I spent ten years working in high-stakes public and regulated environments within the **Swedish Prison & Probation Service (National Transport Unit, NTE)** and **LSS**, bringing practical experience in strict security protocols, confidentiality, risk assessment, and structured work under pressure.
 
-## 🏗️ My Own Home "Grand Lab" Infrastructure
-A practical home lab environment built to simulate real-world attack scenarios & analyze network traffic securely.
-
-### Virtualization & IaC
-* **Hypervisor:** VMware workstation hosting multiple segmented subnets.
-* **Automation:** Managed via **Terraform** & **Ansible** for repeatable deployments of analysis targets & security tools.
-* **Architecture:** Utilizes Bastion hosts & network isolation to ensure secure malware analysis.
-
-### Traffic Analysis & Monitoring
-* **Network Monitoring:** Physical switch configured with **Port-Mirroring (SPAN)** to capture & mirror home-router traffic.
-* **Analysis:** Real-time & offline packet analysis utilizing **Wireshark**.
-* **Threat Detection:** **Security Onion** deployed for log ingestion & alert management.
-* **IoT Assessment:** Evaluation of protocol security across **Zigbee, Thread, Matter, & Z-Wave** environments.
+### Availability (2027)
+* **LIA 2 (Internship & Degree Project):** Available from **February 15, 2027** (weeks 7–23, 17 weeks) — with full flexibility to extend or continue directly after graduation on **June 11, 2027**.
+* **Graduate / Trainee / Junior Roles:** Available from **June–September 2027** (DevSecOps, Platform/Cloud Security, SOC/Blue Team, or Infrastructure).
 
 ---
 
-## 🎯 Education & Certifications
-* 🎓 **Academics:** IT-Säkerhetsspecialist, IT-Högskolan (2025 – 2027).
-  * **Core Coursework:** Operating Systems (Linux/Windows), Networking & Network Security, Python Programming, Virtualization & Cloud Infrastructure, Cryptography, Malware Analysis, Business intelligence, Incident Response, & Traceability.
-* 🛡️ **HackTheBox:** Completed *SOC Analyst* & *Junior Cybersecurity Analyst* paths.
-* ☁️ **Azure:** Studying for Microsoft Azure Fundamentals (AZ-900).
-* 🚀 **Future Focus:** Preparing for CBBH, CPTS, & CDSA certifications.
+### Recent Practical Experience (LIA 1 — Autumn 2026)
+**DevOps / DevSecOps Intern** — *Swedish e-Health SaaS Company (Cloud EHR, NMI) | Platform & Security Team*
+* Built and verified **30 automated CI/CD security gates** in Bitbucket Pipelines (`Gitleaks`, `Trivy`, `Syft/SBOM`, `Checkov`, `TFLint`, `OpenVEX`) in an isolated reference repository using 100% synthetic test data, validated with positive and negative (*Fail-Closed*) tests.
+* Worked hands-on translating regulatory requirements (**ISO/IEC 27001**, **GDPR**, **Swedish Cybersecurity Act / NIS2 / MCFFS 2026:11**, **Patient Data Act / PDL**, **NMI**, and **EU MDR Class IIa / EU AI Act**) into technical controls and STRIDE threat models (`OWASP Threat Dragon`).
+* Designed a log-separation architecture (`Vector` + immutable `S3 WORM`) separating 7-day anonymized troubleshooting logs from 5-year legally mandated access logs.
+* Performed passive DNS & email security assessments (`SPF`, `DKIM`, `DMARC`) with ready-to-apply `Terraform` remediation, deployed local `Docker`/`WSL2` test stacks (`PostgreSQL`, `Swagger/OpenAPI`, `JWT`), and followed live vulnerability patching and incident coordination.
 
 ---
 
-## 📫 Let's Connect
-* **LinkedIn:** [Marcus Österlind](https://www.linkedin.com/in/marcusosterlind)
-* **Email:** marcusosterlind [at] gmail [dot] com
+### Home Lab & Technical Projects
+* **4-Pillar DevSecOps & Compliance Lab:** Connected `Terraform` (provisioning/firewall), `Ansible` (hardening), `K3s Kubernetes` (`Argo CD`, `Kyverno`), and `Wazuh SIEM` across workstation and home server with structured `NIST OSCAL` assurance evidence. *(Private reference repo with synthetic data available for live walkthrough during interviews.)*
+* **Hardened Bastion Remote Access:** Built a zero-exposed-LAN remote access architecture (`Windows 11 Pro` + `WSL2 Kali`) over encrypted Mesh-VPN using key-only `OpenSSH (Ed25519)`, `ProxyJump`, hardened RDP with custom PKI certificate, and automated `PowerShell`/`Bash` verification scripts.
+* **"Grand Lab" Network & DFIR Environment:** Managed switch configured with **Port-Mirroring (SPAN)** feeding `Security Onion` and `Wireshark`, alongside isolated `VMware` analysis VMs (`Kali`, `SIFT`, `REMnux`) and custom `Python` scripts for log and AI security controls.
 
-*“Understanding the mechanics of an attack is the first step in building a resilient defense.”*
+---
+
+### Core Stack & Coursework
+* **Platform & DevSecOps:** `Linux (Ubuntu/Kali)` · `Windows 11/Server` · `Docker` · `Kubernetes (K3s)` · `Terraform` · `Ansible` · `Git` · `Bitbucket Pipelines` · `Argo CD` · `Kyverno`
+* **Security & Monitoring:** `Wazuh SIEM` · `OpenSearch` · `Security Onion` · `Wireshark` · `SIFT/REMnux` · `Gitleaks` · `Trivy` · `Syft (SBOM)` · `Checkov` · `OWASP Threat Dragon` · `SPAN` · `SPF/DKIM/DMARC`
+* **Code & Data:** `Python` · `Bash` · `PowerShell` · `SQL (PostgreSQL)` · `REST / OpenAPI`
+* **Compliance & GRC:** `ISO/IEC 27001` · `NIS2 / MCFFS 2026:11` · `GDPR` · `EU CRA` · `PDL / NMI` · `EU AI Act`
+* **Core Coursework (IT-Högskolan):** Operating Systems (Linux & Windows), Networking, Python, Virtualization & Cloud, Cryptography, Malware Analysis, Threat Intelligence, Traceability (SIEM/OpenSearch), Incident Response.
+
+---
+
+### Continuous Learning & 2027 Certification Track
+* **HackTheBox Academy:** Completed *Junior Cybersecurity Analyst* & *SOC Analyst* job-role paths (active subscription; preparing for **HTB CDSA**).
+* **Cloud & IaC (2027 Targets):** Preparing for **Microsoft SC-500 / SC-200** and **HashiCorp Terraform Associate (004)**.
+
+---
+
+### Contact
+* **LinkedIn:** (https://www.linkedin.com/in/marcusosterlind) *(best way to reach me for LIA-2, and direct email & references provided on request)*
