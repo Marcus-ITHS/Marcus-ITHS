@@ -44,4 +44,4 @@ Before switching careers into cybersecurity, I spent ten years working in high-s
 ---
 
 ### Contact
-* **LinkedIn:** (https://www.linkedin.com/in/marcusosterlind) *(best way to reach me for LIA-2, and direct email & references provided on request)*
+* **LinkedIn:** [linkedin.com/in/marcusosterlind](https://www.linkedin.com/in/marcusosterlind) *(best way to reach me for LIA 2, thesis projects, or 2027 roles — direct email & references provided on request)*
