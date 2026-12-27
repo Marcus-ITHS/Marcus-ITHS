@@ -22,7 +22,8 @@ Before switching careers into cybersecurity, I spent ten years working in high-s
 ---
 
 ### Home Lab & Technical Projects
-* **4-Pillar DevSecOps & Compliance Lab:** Connected `Terraform` (provisioning/firewall), `Ansible` (hardening), `K3s Kubernetes` (`Argo CD`, `Kyverno`), and `Wazuh SIEM` across workstation and home server with structured `NIST OSCAL` assurance evidence. *Public synthetic reference lab available here: [nordic-ehalsa-security-gates](https://github.com/Marcus-ITHS/nordic-ehalsa-security-gates).*
+* **4-Pillar DevSecOps & Compliance Lab:** Connected `Terraform` (provisioning/firewall), `Ansible` (hardening), `K3s Kubernetes` (`Argo CD`, `Kyverno`), and `Wazuh SIEM` across workstation and home server with structured `NIST OSCAL` assurance evidence. *Public synthetic reference lab available here: [nordic-ehalsa-security-gates](https://github.com/Marcus-ITHS/nordic-ehalsa-security-gates).
+* **BASTION — Agentic AI-SecOps Security Controls:** Deterministic, fail-closed security controls for local AI agents (PlanTERS Early Fence & FIDES IPI gate, 42-instruction cBPF `seccomp` + `bubblewrap` sandboxing, `slirp4netns` + `nftables`, hardware PQ `age`/`sops` `memfd` brokering, linear-time `RE2` DLP & OASIS SARIF v2.1.0 assurance suite). Public repo: [bastion-agentic-security-controls](https://github.com/Marcus-ITHS/bastion-agentic-security-controls).
 * **Hardened Bastion Remote Access:** Built a zero-exposed-LAN remote access architecture (`Windows 11 Pro` + `WSL2 Kali`) over encrypted Mesh-VPN using key-only `OpenSSH (Ed25519)`, `ProxyJump`, hardened RDP with custom PKI certificate, and automated `PowerShell`/`Bash` verification scripts.
 * **"Grand Lab" Network & DFIR Environment:** Managed switch configured with **Port-Mirroring (SPAN)** feeding `Security Onion` and `Wireshark`, alongside isolated `VMware` analysis VMs (`Kali`, `SIFT`, `REMnux`) and custom `Python` scripts for log and AI security controls.
 
